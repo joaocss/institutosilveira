@@ -17,3 +17,10 @@ npm-debug.log*
 # Materiais originais pesados (posts e videos do WhatsApp)
 # Remova a linha abaixo se quiser versionar as midias originais tambem.
 midia/originais/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
