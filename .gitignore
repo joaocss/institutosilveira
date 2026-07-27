@@ -1,0 +1,19 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias / logs (caso venha a usar no futuro)
+node_modules/
+npm-debug.log*
+*.log
+
+# Materiais originais pesados (posts e videos do WhatsApp)
+# Remova a linha abaixo se quiser versionar as midias originais tambem.
+midia/originais/
